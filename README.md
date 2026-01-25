@@ -1,3 +1,12 @@
+  <!-- Header Capsule -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:dbeafe,100:94a3b8&height=210&section=header&text=Hi,%20I'm%20ZaneLink&fontSize=68&animation=fadeIn&fontAlignY=38&desc=CS%20x%20AI%20%7C%20Builder%20%7C%20Open%20Source&descAlignY=60" />
+
+  <!-- Typing SVG -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=900&color=000000&background=00000000&center=true&vCenter=true&width=560&lines=Welcome+to+my+GitHub+space.;CS+%E2%9C%95+AI+%E2%9C%95+Product+Engineering" />
+  </a>
+
+  <br/><br/>
 <div align="center">
   <!-- Badges -->
   <p>
@@ -75,4 +84,6 @@ I am an undergraduate student at **Nanjing University of Information Science and
   <br/>
   <img src="https://github.com/ZaneLink-lab/ZaneLink-lab/blob/output/github-contribution-grid-snake.svg" alt="snake animation"/>
 </div>
+-->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:dbeafe,100:94a3b8&height=160&section=footer" />
 -->
