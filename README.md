@@ -2,10 +2,13 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:dbeafe,100:94a3b8&height=210&section=header&text=Hi,%20I'm%20ZaneLink&fontSize=68&animation=fadeIn&fontAlignY=38&desc=CS%20x%20AI%20%7C%20Builder%20%7C%20Open%20Source&descAlignY=60" />
 
   <!-- Typing SVG -->
+<div align="center">
+
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=900&color=000000&background=00000000&center=true&vCenter=true&width=560&lines=Welcome+to+my+GitHub+space.;CS+%E2%9C%95+AI+%E2%9C%95+Product+Engineering" />
   </a>
 
+</div>
   <br/><br/>
 <div align="center">
   <!-- Badges -->
