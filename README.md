@@ -19,7 +19,7 @@
     <a href="mailto:3132326459@qq.com">
       <img src="https://img.shields.io/badge/Email-Contact Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
     </a>
-    <a href="https://zanelink-lab.github.io">
+    <a href="https://my-blog-website-sepia-five.vercel.app/about">
       <img src="https://img.shields.io/badge/Blog-ZaneLink-000000?style=for-the-badge&logo=hugo&logoColor=white"/>
     </a>
   </p>
